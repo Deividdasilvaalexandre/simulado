@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog.js"defer></script>
+    <title>Cálculo para Custos de Barris e Garrafas</title>
+</head>
+<body>
+    <h1>Cálculo para Garrafas e Barris de Vinhos</h1>
+        <label for="opcao"><br>
+            <select id="opcao">
+                <option value="barril">Escolha este para Barril</option><br>
+                <option value="garrafa">Escolha este para Garrafas</option><br>
+            </select>
+        </label><br>
+        <h2>Cálculo para Barris de Vinhos</h2>
+        <label for="altura">Digite a altura do Barril</label><br>
+        <input type="text" id="altura" placeholder="altura"><br><br>
+        <label for="diametrome"></label>Digite o diâmetro menor do Barril<br>
+        <input type="text" id="diametrome" placeholder="diametrome"><br><br>
+        <label for="diametroma"></label>Digite o Diâmetro maior do Barril<br>
+        <input type="text" id="diametroma" placeholder="diametroma"><br><br>
+        <hr>
+        <h3>Cálculo para Garrafas de Vinhos</h3>
+        <label for="raio">Digite o raio da Garrafa</label><br>
+        <input type="text" id="raio" placeholder="raio"><br><br>
+        <label for="alturaCil">Digite a altura da Garrafa</label><br>
+        <input type="text" id="alturaCil" placeholder="alturaCil"><br><br>
+        <br>
+        <button onclick="principal()">Calcular</button><br>
+        <div id="resposta"></div>
+</body>
+</html>
